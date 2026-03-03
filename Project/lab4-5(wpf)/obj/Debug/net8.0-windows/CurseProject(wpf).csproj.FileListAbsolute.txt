@@ -1,0 +1,299 @@
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).exe
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).deps.json
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).runtimeconfig.json
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).pdb
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\MyRecipies_DAL.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\MyRecipies_DAL.pdb
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).csproj.AssemblyReference.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AddPage4.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Resources\Resources.en.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Resources\Resources.ru.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\AdminSideBar.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\ChangeLangBut.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\NavPanel.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\SideBar.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AddNewRecipePage6.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AddPage4.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AdminMainPage5.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\LoginPage3.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\MyRecipesPage2.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RecomendationPage1.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\UpdRecipePage7.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\App.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf)_MarkupCompile.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf)_MarkupCompile.lref
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\App.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\AdminSideBar.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\ChangeLangBut.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\NavPanel.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\SideBar.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\MainWindow.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AddNewRecipePage6.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AdminMainPage5.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\LoginPage3.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\MyRecipesPage2.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RecomendationPage1.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\UpdRecipePage7.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).g.resources
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).GeneratedMSBuildEditorConfig.editorconfig
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).AssemblyInfoInputs.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).AssemblyInfo.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).csproj.CoreCompileInputs.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CursePro.89695752.Up2Date
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\refint\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).pdb
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).genruntimeconfig.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\ref\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\SearchPage8.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\SearchPage8.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetRecipePage9.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetRecipePage9.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RegistrationPage11.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RegistrationPage11.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AcountPage12.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AcountPage12.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetUserRecipePage14.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetUserRecipePage14.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).exe
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).deps.json
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).runtimeconfig.json
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).pdb
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\MyRecipies_DAL.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\MyRecipies_DAL.pdb
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).csproj.AssemblyReference.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\AdminSideBar.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\ChangeLangBut.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\NavPanel.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\SideBar.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AcountPage12.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AddNewRecipePage6.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AdminMainPage5.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetRecipePage9.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetUserRecipePage14.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\LoginPage3.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\MyRecipesPage2.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RecomendationPage1.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RegistrationPage11.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\SearchPage8.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\UpdRecipePage7.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\App.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf)_MarkupCompile.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf)_MarkupCompile.lref
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\AdminSideBar.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\ChangeLangBut.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\NavPanel.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\SideBar.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\MainWindow.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AcountPage12.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AddNewRecipePage6.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AdminMainPage5.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetRecipePage9.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetUserRecipePage14.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\LoginPage3.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\MyRecipesPage2.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RecomendationPage1.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RegistrationPage11.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\SearchPage8.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\UpdRecipePage7.baml
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).g.resources
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).GeneratedMSBuildEditorConfig.editorconfig
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).AssemblyInfoInputs.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).AssemblyInfo.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).csproj.CoreCompileInputs.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CursePro.89695752.Up2Date
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\refint\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).pdb
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).genruntimeconfig.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\ref\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\Realese\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\App.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).exe
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).deps.json
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).runtimeconfig.json
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\CurseProject(wpf).pdb
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\MyRecipies_DAL.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\bin\Debug\net8.0-windows\MyRecipies_DAL.pdb
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).csproj.AssemblyReference.cache
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\AdminSideBar.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\NavPanel.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\SideBar.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AcountPage12.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AddNewRecipePage6.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AdminMainPage5.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetRecipePage9.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetUserRecipePage14.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\LoginPage3.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\MyRecipesPage2.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RecomendationPage1.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RegistrationPage11.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\SearchPage8.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\UpdRecipePage7.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\App.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf)_MarkupCompile.cache
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf)_MarkupCompile.lref
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\App.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\AdminSideBar.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\NavPanel.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Controls\SideBar.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\MainWindow.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AcountPage12.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AddNewRecipePage6.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\AdminMainPage5.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetRecipePage9.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\GetUserRecipePage14.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\LoginPage3.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\MyRecipesPage2.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RecomendationPage1.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\RegistrationPage11.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\SearchPage8.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\Pages\UpdRecipePage7.baml
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).g.resources
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).GeneratedMSBuildEditorConfig.editorconfig
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).AssemblyInfoInputs.cache
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).AssemblyInfo.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).csproj.CoreCompileInputs.cache
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CursePro.89695752.Up2Date
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\refint\CurseProject(wpf).dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).pdb
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\CurseProject(wpf).genruntimeconfig.cache
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\ref\CurseProject(wpf).dll

@@ -1,0 +1,63 @@
+﻿<Page x:Class="lab4_5_wpf_.Pages.AcountPage12"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:lab4_5_wpf_.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="900" d:DesignWidth="1600"
+      Title="AcountPage12">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="600" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Button Content="Back" Background="Gray" Foreground="White" Height="90" FontSize="24" 
+            BorderThickness="0" Margin="30,60,30,30" Click="GoToBack" VerticalAlignment="Top"/>
+
+        <StackPanel Grid.Column="1" Orientation="Vertical" Width="500" HorizontalAlignment="Left" Margin="30">
+            <TextBlock Text="Your account" FontSize="32" Foreground="White" FontWeight="DemiBold" HorizontalAlignment="Center" Margin="0 0 0 20"/>
+
+            <TextBlock Text="Login:" Foreground="White" FontSize="16" Margin="0"/>
+            <Border BorderThickness="0,0,0,2" BorderBrush="White" Margin="5,5,5,30">
+                <TextBlock x:Name="LoginBlock"
+                 Background="Transparent"
+                 Foreground="White"
+                 FontSize="14"
+                 Padding="5"
+                />
+            </Border>
+            
+            <TextBlock Text="Status:" Foreground="White" FontSize="16" Margin="0"/>
+            <Border BorderThickness="0,0,0,2" BorderBrush="White" Margin="5,5,5,60">
+                <TextBlock x:Name="StatusBlock"
+                 Background="Transparent"
+                 Foreground="White"
+                 FontSize="14"
+                 Padding="5"/>
+            </Border>
+
+            <TextBlock Text="Your BlackList:" Foreground="White" FontSize="16" Margin="0"/>
+            <Border BorderThickness="0,0,0,2" BorderBrush="White" Margin="5,5,5,60">
+                <TextBox x:Name="BLBox"
+                         BorderThickness="0"
+                         CaretBrush="White"
+                         Background="Transparent"
+                         Foreground="White"
+                         FontSize="14"
+                         Padding="5" />
+            </Border>
+            <Button Content="Save black list" Background="Gray" Foreground="White" Height="90" FontSize="24" 
+            BorderThickness="0" Margin="30,60,30,30" Click="SaveBlackList" VerticalAlignment="Top"/>
+
+
+            <Button Content="Log out" Background="#FF7A20" Foreground="White" Height="90" FontSize="24" 
+            BorderThickness="0" Margin="30,60,30,30" Click="LogOut" VerticalAlignment="Top"/>
+
+
+        </StackPanel>
+
+    </Grid>
+</Page>

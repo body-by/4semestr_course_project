@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Controls\AdminSideBar.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Controls\NavPanel.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Controls\SideBar.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\AcountPage12.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\AddNewRecipePage6.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\AdminMainPage5.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\GetRecipePage9.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\GetUserRecipePage14.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\LoginPage3.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\MyRecipesPage2.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\RecomendationPage1.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\RegistrationPage11.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\SearchPage8.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Pages\UpdRecipePage7.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Controls\AdminSideBar.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Controls\NavPanel.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Controls\SideBar.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\AcountPage12.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\AddNewRecipePage6.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\AdminMainPage5.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\GetRecipePage9.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\GetUserRecipePage14.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\LoginPage3.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\MyRecipesPage2.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\RecomendationPage1.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\RegistrationPage11.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\SearchPage8.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Pages\UpdRecipePage7.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>

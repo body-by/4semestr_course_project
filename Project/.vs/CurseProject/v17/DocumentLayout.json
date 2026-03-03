@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.uni\\2\u043A\u0443\u0440\u0441\\4\u0441\u0435\u043C\u0435\u0441\u0440\\\u041E\u041E\u041F\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\Realese \u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u041A\u0430\u0432\u0435\u0446\u043A\u0438\u0439\\lab4-5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60C1603F-46BC-4C9F-AC83-432333191DC0}|lab4-5(wpf)\\CurseProject(wpf).csproj|d:\\.uni\\2\u043A\u0443\u0440\u0441\\4\u0441\u0435\u043C\u0435\u0441\u0440\\\u043E\u043E\u043F\\\u043A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\realese \u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u043A\u0430\u0432\u0435\u0446\u043A\u0438\u0439\\lab4-5\\lab4-5(wpf)\\pages\\searchpage8.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{60C1603F-46BC-4C9F-AC83-432333191DC0}|lab4-5(wpf)\\CurseProject(wpf).csproj|solutionrelative:lab4-5(wpf)\\pages\\searchpage8.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 287,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SearchPage8.xaml",
+              "DocumentMoniker": "D:\\.uni\\2\u043A\u0443\u0440\u0441\\4\u0441\u0435\u043C\u0435\u0441\u0440\\\u041E\u041E\u041F\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\Realese \u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u041A\u0430\u0432\u0435\u0446\u043A\u0438\u0439\\lab4-5\\lab4-5(wpf)\\Pages\\SearchPage8.xaml",
+              "RelativeDocumentMoniker": "lab4-5(wpf)\\Pages\\SearchPage8.xaml",
+              "ToolTip": "D:\\.uni\\2\u043A\u0443\u0440\u0441\\4\u0441\u0435\u043C\u0435\u0441\u0440\\\u041E\u041E\u041F\\\u041A\u0443\u0440\u0441\u043E\u0432\u043E\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\Realese \u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u0440\u0430\u0431\u043E\u0442\u0430 \u041A\u0430\u0432\u0435\u0446\u043A\u0438\u0439\\lab4-5\\lab4-5(wpf)\\Pages\\SearchPage8.xaml",
+              "RelativeToolTip": "lab4-5(wpf)\\Pages\\SearchPage8.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-22T19:49:28.81Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

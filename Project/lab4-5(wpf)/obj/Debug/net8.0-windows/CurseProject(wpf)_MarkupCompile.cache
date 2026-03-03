@@ -1,0 +1,20 @@
+﻿CurseProject(wpf)
+
+
+winexe
+C#
+.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\obj\Debug\net8.0-windows\
+lab4_5_wpf_
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\lab4-5(wpf)\App.xaml
+15-1047836593
+
+19-1874354194
+229-398407198
+Controls\AdminSideBar.xaml;Controls\NavPanel.xaml;Controls\SideBar.xaml;MainWindow.xaml;Pages\AcountPage12.xaml;Pages\AddNewRecipePage6.xaml;Pages\AdminMainPage5.xaml;Pages\GetRecipePage9.xaml;Pages\GetUserRecipePage14.xaml;Pages\LoginPage3.xaml;Pages\MyRecipesPage2.xaml;Pages\RecomendationPage1.xaml;Pages\RegistrationPage11.xaml;Pages\SearchPage8.xaml;Pages\UpdRecipePage7.xaml;
+
+False
+

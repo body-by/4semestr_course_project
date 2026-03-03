@@ -1,0 +1,216 @@
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.csproj.AssemblyReference.cache
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.GeneratedMSBuildEditorConfig.editorconfig
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.AssemblyInfoInputs.cache
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.AssemblyInfo.cs
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.csproj.CoreCompileInputs.cache
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.exe
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.deps.json
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.runtimeconfig.json
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.pdb
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Azure.Core.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Azure.Identity.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.ClientModel.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Memory.Data.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Text.Json.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL.pdb
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipi.04E31B0A.Up2Date
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\refint\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.pdb
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.genruntimeconfig.cache
+D:\.uni\2курс\4семеср\ООП\Projects\lab4-5\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\ref\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.exe
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.deps.json
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.runtimeconfig.json
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.pdb
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Azure.Core.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Azure.Identity.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.ClientModel.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Memory.Data.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Text.Json.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL.pdb
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.csproj.AssemblyReference.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.GeneratedMSBuildEditorConfig.editorconfig
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.AssemblyInfoInputs.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.AssemblyInfo.cs
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.csproj.CoreCompileInputs.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipi.04E31B0A.Up2Date
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\refint\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.pdb
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.genruntimeconfig.cache
+D:\.uni\2курс\4семеср\ООП\Projects\CurseProject\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\ref\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.exe
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.deps.json
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.runtimeconfig.json
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL_Test.pdb
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Azure.Core.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Azure.Identity.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.ClientModel.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Memory.Data.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Text.Json.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\bin\Debug\net8.0\MyRecipies_DAL.pdb
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.csproj.AssemblyReference.cache
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.GeneratedMSBuildEditorConfig.editorconfig
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.AssemblyInfoInputs.cache
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.AssemblyInfo.cs
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.csproj.CoreCompileInputs.cache
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipi.04E31B0A.Up2Date
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\refint\MyRecipies_DAL_Test.dll
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.pdb
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\MyRecipies_DAL_Test.genruntimeconfig.cache
+D:\.uni\2курс\4семеср\ООП\Курсовой проект 4 семестр\Realese Курсовая работа Кавецкий\lab4-5\MyRecipies_DAL_Test\obj\Debug\net8.0\ref\MyRecipies_DAL_Test.dll
